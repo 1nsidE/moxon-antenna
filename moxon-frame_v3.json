@@ -1,0 +1,36 @@
+{
+    "fileFormatVersion": "1",
+    "parameterSets": {
+        "869mhz": {
+            "$fn": "128",
+            "brace_width": "5",
+            "bridge_pitch": "7",
+            "bridge_width": "1",
+            "channel_cover_thickness": "0.40000000000000002",
+            "channel_floor_ratio": "0.20000000000000001",
+            "channel_opening_ratio": "0.69999999999999996",
+            "channel_separation": "0.40000000000000002",
+            "coax_dia": "2.7000000000000002",
+            "connector": "sma",
+            "correction_factor": "1.05",
+            "edge_rounding": "1.5",
+            "feedpoint_reach": "25",
+            "frame_width": "9",
+            "freq_mhz": "869",
+            "handle_base_length": "50",
+            "handle_bend_radius": "13.5",
+            "handle_length": "25.1",
+            "handle_width": "9",
+            "minimum_frame_thickness": "2.5",
+            "part": "frame",
+            "rail_height": "1.8",
+            "rail_width": "1.5",
+            "sma_body_dia": "6.5",
+            "sma_port_depth": "8",
+            "spine_width": "8",
+            "wire_bend_ratio": "1.8",
+            "wire_dia_mm": "1.3",
+            "wire_tolerance": "0.10000000000000001"
+        }
+    }
+}
