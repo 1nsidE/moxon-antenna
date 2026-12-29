@@ -1,0 +1,46 @@
+# SMA Connector Crimp Ferrule Gap & Handle Lock (sma_crimp_ferrule_gap.png)
+# Edit any text after "=".
+# To remove any callout box (and its pointer line), note, or metric item, delete its [section] or leave its values empty.
+
+[header]
+title = SMA Connector Crimp Ferrule Gap & Handle Lock
+subtitle = Leave an intentional 1.3 mm gap behind the collar when crimping so the printed retaining wall locks the SMA plug axially
+
+[left_panel]
+title = 1. Crimped SMA Plug: Required 1.3 mm Ferrule Gap
+gap_badge = 1.3 mm
+
+[left_tip_collar]
+title = Fixed Collar
+
+[left_tip_gap]
+title = Required Ferrule Gap (1.3 mm)
+line1 = Exposed braid over crimp post (Ø 3.2 mm)
+line2 = Do NOT crimp ferrule flush against collar
+
+[left_tip_coax]
+title = RG316 Coax
+line2 = Routes inside handle
+
+[left_tip_ferrule]
+title = Crimped Hex Ferrule
+line1 = Set back 1.3 mm before crimping onto braid
+
+[left_note]
+title = Why this gap is mandatory:
+line1 = If crimped flush, the handle's retaining wall has nowhere to sit — leave ~1.3 mm behind the collar before crimping.
+
+[right_panel]
+title = 2. How the Gap Locks Inside the Handle Cradle
+
+[right_tip_cover]
+title = Clip-On SMA Cover (sma_cover)
+line1 = Closes over the retaining wall & ferrule;
+
+[right_tip_overhang]
+title = 0.5 mm Collar Overhang
+line1 = Hex nut clears handle to mate easily
+
+[right_note]
+title = Mechanical strain relief:
+line1 = Locks the SMA plug against push & pull forces so connecting coax never stresses the feedpoint solder joint.
